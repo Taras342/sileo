@@ -1,0 +1,42 @@
+{
+  "class": "DepictionTabView",
+  "minVersion": "1.0",
+  "headerImage": "",
+  "tintColor": "#2563eb",
+  "tabs": [
+    {
+      "class": "DepictionStackView",
+      "tabname": "Описание",
+      "views": [
+        {
+          "class": "DepictionSubheaderView",
+          "title": "CharacterWallpaper",
+          "useBoldText": true
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "На экране блокировки персонаж стоит крупно по центру. При разблокировке он пружиной уезжает в позу на домашнем экране: маленькая справа внизу, наполовину за правым краем или только верх снизу.\n\nКартинку с прозрачным фоном положи в `/var/jb/var/mobile/Library/CharacterWallpaper/character.png`. Стиль по умолчанию — shrink. Другой стиль: в той же папке `config.plist` с ключом `style` и значением `shrink`, `slide` или `peek`.",
+          "useSpacing": true
+        },
+        {
+          "class": "DepictionSpacerView",
+          "spacing": 8
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "Устройство",
+          "text": "iPhone 8, 8 Plus или X, palera1n"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "Прошивка",
+          "text": "iOS 15/16, rootless"
+        },
+        {
+          "class": "DepictionSpacerView",
+          "spacing": 12
+        }
+      ]
+    }
+  ]
+}

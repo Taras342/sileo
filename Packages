@@ -100,3 +100,19 @@ SHA256: 5cda0d82a889720290d4bcd949249ef31eb1c581b656b9ee5f3eeaa03c676074
 Icon: https://taras342.github.io/sileo/assets/icon.png
 SileoDepiction: https://taras342.github.io/sileo/depictions/com.egor.unlockanim.json
 
+Package: com.egor.characterwallpaper
+Name: CharacterWallpaper
+Description: Персонаж на экране блокировки. При разблокировке уезжает в позу на домашнем экране.
+Depends: mobilesubstrate, firmware (>= 15.0)
+Maintainer: Егор
+Author: Егор
+Section: Tweaks
+Architecture: iphoneos-arm64
+Version: 0.0.1
+Filename: debs/com.egor.characterwallpaper_0.0.1_iphoneos-arm64.deb
+Size: 5396
+MD5sum: 44f72ca51d1c6b4d6ab266ce83b29a26
+SHA1: 31f3cd4af68fcb2492839e2cb2980965ec17da4a
+SHA256: 89658786512d605a674b3a4d1bb8e91b9450759d02e2e722ad3276f0c47a9747
+Icon: https://taras342.github.io/sileo/assets/icon.png
+SileoDepiction: https://taras342.github.io/sileo/depictions/com.egor.characterwallpaper.json
