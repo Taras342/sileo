@@ -10,20 +10,20 @@ MD5Sum:
  09c0a26b1e603d6dd1dcbd1101ec39b2 2178 main/binary-iphoneos-arm/Packages
  d4e1651d56359a6a07fe2ab6c5b6f555 978 main/binary-iphoneos-arm/Packages.bz2
  7670542a5dbfa39e8dbe110ddd9ac934 942 main/binary-iphoneos-arm/Packages.gz
- 6c86d3a547e1b9238ab86aad8693c478 2877 main/binary-iphoneos-arm64/Packages
- 9d9ae31859462b7581afa8350c014784 1188 main/binary-iphoneos-arm64/Packages.bz2
- e8ac692e64639c46efeaf6e797d67e3b 1147 main/binary-iphoneos-arm64/Packages.gz
+ 94ad93b7b1923ab8fd6ac7eb2ffad581 2881 main/binary-iphoneos-arm64/Packages
+ e5122c279f8988f3edf0a479efad55e2 1199 main/binary-iphoneos-arm64/Packages.bz2
+ 0e1c73860811d43109ca9a6b3acfec6b 1154 main/binary-iphoneos-arm64/Packages.gz
 SHA1:
  0a7561a72628ebc060cb1dd5486234dc6c013a7c 2178 main/binary-iphoneos-arm/Packages
  bd2603ec605c24bd1311f272eb637b2251d93e23 978 main/binary-iphoneos-arm/Packages.bz2
  899ddb25e9da8db50b4232dd014f66fb084c62ba 942 main/binary-iphoneos-arm/Packages.gz
- 747cbf28a2823198e666d0460284dfa16fd1a1fc 2877 main/binary-iphoneos-arm64/Packages
- 83bb5fea2ec75f934db3c67e9a3d18a7c2f65711 1188 main/binary-iphoneos-arm64/Packages.bz2
- 7e4a096fdcf4ace3d01432c2da62227da3453617 1147 main/binary-iphoneos-arm64/Packages.gz
+ 37af911c9526217b0250251cf9ecac1ee5559cdf 2881 main/binary-iphoneos-arm64/Packages
+ cbcc1ea27a7e4c101d44c45f954018e376a8f22b 1199 main/binary-iphoneos-arm64/Packages.bz2
+ c6179cf438d7341f22c87b139236624607dcc715 1154 main/binary-iphoneos-arm64/Packages.gz
 SHA256:
  84e2baf85db173570a374acd5a012713d7b07f58370c5bdf8d6e07961e6296c8 2178 main/binary-iphoneos-arm/Packages
  238474857177bd0a5677ab34c1eac15591206b33c8d65265bf285a49d7ebd9eb 978 main/binary-iphoneos-arm/Packages.bz2
  11c8bfd71f4b09c69a1200167072a7a04c68046d8b434195373886a525582ace 942 main/binary-iphoneos-arm/Packages.gz
- f4a4b77a5794ca61ff88b70179e9651b9c1cc5c2020ac2b9fd457de525165d4e 2877 main/binary-iphoneos-arm64/Packages
- 7cf3ae049e8de1ae76cbbd6cc081daabfe474de9c1ab1a7a28f9fe5cd01a2ff7 1188 main/binary-iphoneos-arm64/Packages.bz2
- b482f8c14411f27a9ef54cc6fc69da39149e293542bfc6b898bcb9081bfcc7e8 1147 main/binary-iphoneos-arm64/Packages.gz
+ 5c4ae4ab9088ac13830045001300aec64ee363d5a10c7be190f0b51d258f718e 2881 main/binary-iphoneos-arm64/Packages
+ 1b1f749b014203a13c1c64f4367455ce0be6cff93326021b67760173030b0022 1199 main/binary-iphoneos-arm64/Packages.bz2
+ 59fe12fa88315bc134212777bc5704e8936ad3f8149a6c5d283327aa3958567b 1154 main/binary-iphoneos-arm64/Packages.gz

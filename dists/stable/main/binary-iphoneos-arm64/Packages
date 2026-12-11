@@ -51,17 +51,17 @@ SileoDepiction: https://taras342.github.io/sileo/depictions/com.egor.unlockanim.
 
 Package: com.egor.characterwallpaper
 Name: CharacterWallpaper
-Description: Персонаж виден на экране блокировки и не занимает весь экран.
+Description: Персонаж остаётся на экране блокировки после включения экрана.
 Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
 Maintainer: Егор
 Author: Егор
 Section: Tweaks
 Architecture: iphoneos-arm64
-Version: 0.0.5
-Filename: debs/com.egor.characterwallpaper_0.0.5_iphoneos-arm64.deb
-Size: 11338
-MD5sum: 561ac250af27e7462f8995f11701fa35
-SHA1: eaed01bda3c6996a1837b815773b88a2ee9825dd
-SHA256: 43429e79d4c98fa2ff8c3fd4f483575ad0f7a8e2ea24e03459d51549cc8a0cfc
+Version: 0.0.6
+Filename: debs/com.egor.characterwallpaper_0.0.6_iphoneos-arm64.deb
+Size: 11906
+MD5sum: b804be75bd2ab938304dffd4836210c1
+SHA1: bf744d0e106d66e2d96f1123205dded833f16a82
+SHA256: 0d77aadd17fe35611fe96fa208fc06f80d46d7c8d23842bea4e832643a30de64
 Icon: https://taras342.github.io/sileo/assets/icon.png
 SileoDepiction: https://taras342.github.io/sileo/depictions/com.egor.characterwallpaper.json
