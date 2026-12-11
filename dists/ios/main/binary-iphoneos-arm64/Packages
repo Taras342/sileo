@@ -51,17 +51,17 @@ SileoDepiction: https://taras342.github.io/sileo/depictions/com.egor.unlockanim.
 
 Package: com.egor.characterwallpaper
 Name: CharacterWallpaper
-Description: Персонаж на экране блокировки. Картинку и анимацию выбирают в Настройках.
+Description: Персонаж на экране блокировки. В Настройках пункт «Персонаж»: своё фото и тип анимации.
 Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
 Maintainer: Егор
 Author: Егор
 Section: Tweaks
 Architecture: iphoneos-arm64
-Version: 0.0.2
-Filename: debs/com.egor.characterwallpaper_0.0.2_iphoneos-arm64.deb
-Size: 10274
-MD5sum: c1e052d44aae84ea88286a6a042ffe6e
-SHA1: 4e2b419a0676c4e282bd84f3745cf65c19b05c40
-SHA256: 30f6ac6c5f3912f955d2e796fdcf8bccdb2733fbb6c25543e6ffe8688a9f4b16
+Version: 0.0.3
+Filename: debs/com.egor.characterwallpaper_0.0.3_iphoneos-arm64.deb
+Size: 10322
+MD5sum: 6270479448c623052fae36c1c30e06fe
+SHA1: bd7ad6039c9294601c4f32ce4151cce0c760e4fd
+SHA256: e4e92930abcbe42b405d669544654ea1a9018e27573bdb5a2b3be97bad424dd7
 Icon: https://taras342.github.io/sileo/assets/icon.png
 SileoDepiction: https://taras342.github.io/sileo/depictions/com.egor.characterwallpaper.json
