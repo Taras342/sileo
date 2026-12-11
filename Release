@@ -7,14 +7,14 @@ Architectures: iphoneos-arm iphoneos-arm64
 Components: main
 Description: Твики для iOS 16.7
 MD5Sum:
- dbbc5e11fc52ee7cf924639deee9df8b 5086 Packages
- dee980d35e03e281f7a9399585b392b2 1533 Packages.gz
- b270b4460a26a596f229ab136f117802 1649 Packages.bz2
+ fc9e49856adcaacf0203a03889edbbc9 5004 Packages
+ c52811dfc003da47fc7f126470c953a5 1481 Packages.gz
+ e4e20a76a373fe096ac0e7f4734ce9cf 1606 Packages.bz2
 SHA1:
- 0e2d46ca8ce4fe364c43d1d40578c8cca7739d0e 5086 Packages
- b5fb342122e8d8851c7d88924fcf32bffcdedca8 1533 Packages.gz
- c0b3371dfdd6af62392f3e2c4ebedbc9d0093e2b 1649 Packages.bz2
+ dec6f44499fde71ecfde80a97805aa80d508a9fd 5004 Packages
+ 91c3e46dcbb2b91804fdb3ac1ae6ad0da9ec2411 1481 Packages.gz
+ 7d356fa691878d952693a51b58d1b7463c758f79 1606 Packages.bz2
 SHA256:
- 85681fdc07669d035574251ecb8bd103668ce2de17f9c6148e2c8810e875d118 5086 Packages
- 7ab96e268094a9e6c0f399a865b7e81d6886ada5a6cdcf4760fafd88d2f99be4 1533 Packages.gz
- c81c70a5529c8e4043eb57bd5751fe10e1c2a8a9105406fb2849250548ef23d3 1649 Packages.bz2
+ 787b61de774c9e7f7d3167adad513d996d589fc933d4a209768e409c54cfde1d 5004 Packages
+ dfb0fda1392b0ef221df526ec69c661e491bf668d4d9987ae3b9d0be97506946 1481 Packages.gz
+ dff59142494cb3cae1f162cc886ca92bdd024ed3b6664ba7b76c4de3bbd23bc7 1606 Packages.bz2
